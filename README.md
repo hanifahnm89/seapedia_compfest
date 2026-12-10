@@ -1,107 +1,106 @@
-# SEAPEDIA 🌊
+# SEAPEDIA — Multi-Role Marketplace Platform
 
-SEAPEDIA is a web-based seafood marketplace designed to connect buyers, sellers, and delivery partners in one platform. The application provides a digital marketplace experience where users can explore seafood products and access features based on their account roles.
+SEAPEDIA is a web-based e-commerce marketplace application designed to connect buyers, sellers, administrators, and delivery partners within a single platform. The application provides a role-based system that enables users to access marketplace features according to their respective roles.
 
-## Features
+## ✨ Key Features
 
-- **User Authentication** — Account authentication using JSON Web Tokens (JWT).
-- **Role-Based Access Control** — Access is organized around four user roles: Admin, Seller, Buyer, and Driver.
-- **Marketplace** — Product discovery and marketplace functionality.
-- **Product Search** — Search for products in the marketplace.
-- **Pagination** — Browse product listings in paginated results.
-- **Database Integration** — Relational data management using PostgreSQL and Prisma ORM.
+- **Multi-Role Access:** Supports four user roles: Admin, Seller, Buyer, and Driver.
+- **User Authentication:** Implements JWT-based authentication to manage user access.
+- **Role-Based Authorization:** Provides access control based on user roles and permissions.
+- **Product Management:** Supports marketplace product-related operations.
+- **Product Search:** Enables users to search for products within the marketplace.
+- **Pagination:** Organizes product listings into manageable pages.
+- **Database Integration:** Uses Prisma ORM and PostgreSQL for data management and database operations.
 
-## Tech Stack
+## 🛠️ Tech Stack
 
-- **Next.js** — React framework for the web application.
-- **React** — Component-based user interface.
-- **TypeScript** — Static typing for maintainable application code.
-- **Prisma ORM** — Database access and data modeling.
-- **PostgreSQL** — Relational database.
-- **JWT** — Token-based authentication.
+| Technology | Description |
+|---|---|
+| Next.js | React framework for web application development |
+| React | Component-based user interface development |
+| TypeScript | Static typing for maintainable code |
+| Prisma ORM | Database access and data modeling |
+| PostgreSQL | Relational database management |
+| JWT | Token-based authentication |
 
-## Getting Started
+## 📁 Project Structure
+
+```text
+seapedia_compfest/
+├── app/             # Application routes and pages
+├── components/      # Reusable UI components
+├── features/
+│   └── auth/        # Authentication functionality
+├── hooks/           # Reusable React hooks
+├── lib/             # Shared utilities and libraries
+├── prisma/          # Prisma schema and database resources
+├── public/          # Static assets
+├── types/           # TypeScript type definitions
+├── package.json     # Project dependencies and scripts
+└── README.md
+```
+
+## 🚀 Getting Started
 
 ### Prerequisites
 
-Make sure the following tools are installed:
+Make sure you have installed:
 
 - Node.js
 - npm
-- PostgreSQL database
+- PostgreSQL
 
 ### Installation
 
-1. Clone the repository:
+1. Clone this repository:
 
    ```bash
    git clone https://github.com/hanifahnm89/seapedia_compfest.git
    ```
 
-2. Move into the project directory:
+2. Navigate to the project directory:
 
    ```bash
    cd seapedia_compfest
    ```
 
-3. Install the dependencies:
+3. Install dependencies:
 
    ```bash
    npm install
    ```
 
-4. Configure the environment variables.
+4. Configure the environment variables by creating a `.env` file in the project root. Add the required database connection and authentication configurations according to the application setup.
 
-   Create a `.env` file in the project root and add the environment variables required by the application. Use the variable names and configuration expected by the project's Prisma schema and authentication implementation. Do not commit secret keys or database credentials.
-
-5. Generate the Prisma Client if required by the project setup:
+5. Generate Prisma Client:
 
    ```bash
    npx prisma generate
    ```
 
-6. Start the development server:
+6. Set up the database using the migration configuration provided in the project.
+
+7. Run the development server:
 
    ```bash
    npm run dev
    ```
 
-7. Open [http://localhost:3000](http://localhost:3000) in your browser.
+8. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-> **Note:** Database setup and migration commands depend on the Prisma schema and migration files included in this repository. Check the project's Prisma configuration before running migrations.
+## 📜 Available Scripts
 
-## Project Structure
+| Command | Description |
+|---|---|
+| `npm run dev` | Starts the development server |
+| `npm run build` | Builds the application for production |
+| `npm run start` | Runs the production application |
+| `npm run lint` | Runs code linting checks |
 
-The application follows a Next.js project structure. Main directories and files include:
+## 👩‍💻 Author
 
-```text
-seapedia_compfest/
-├── app/            # Next.js application routes and pages
-├── prisma/         # Prisma schema and database-related files
-├── public/         # Static assets
-├── package.json    # Dependencies and scripts
-└── README.md
-```
+**Hanifah Nur Mawaddah**
 
-The exact structure may evolve as the application develops.
-
-## Development
-
-To create a production build:
-
-```bash
-npm run build
-```
-
-To run the production build locally:
-
-```bash
-npm run start
-```
-
-## Author
-
-**Hanifah Nur Mawaddah**  
 Informatics Engineering Student  
 Faculty of Computer Science, Universitas Brawijaya
 
