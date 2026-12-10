@@ -1,36 +1,93 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SISTECH CAFE ☕
 
-## Getting Started
+A coffee shop website built to introduce a local coffee brand that celebrates Indonesian women through its products and identity.
 
-First, run the development server:
+SISTECH CAFE presents a modern and welcoming digital experience, allowing visitors to explore the brand, discover its menu, and learn more about its promotions.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+**Live Website:** [SISTECH CAFE](https://sistech-fe-portoprogram.vercel.app/)
+
+## ✨ Features
+
+- **Landing Page** — Introduces SISTECH CAFE and its brand identity.
+- **Navigation Bar** — Provides navigation to Menu, About Us, and Promo sections.
+- **Menu Section Access** — Allows visitors to explore the coffee shop's menu.
+- **Brand Introduction** — Highlights the brand's identity and its commitment to empowering extraordinary women in Indonesia.
+- **Login Button** — Provides an entry point to the login interface.
+
+## 🛠️ Tech Stack
+
+- **Next.js** — React framework for building the web application.
+- **React** — Component-based user interface development.
+- **TypeScript** — Static typing for more maintainable code.
+- **Tailwind CSS** — Utility-first CSS framework for styling.
+
+## 🚀 Getting Started
+
+Follow these steps to run the project locally.
+
+### Prerequisites
+
+Make sure you have installed:
+
+- Node.js
+- npm
+
+### Installation
+
+1. Clone this repository:
+
+   ```bash
+   git clone https://github.com/hanifahnm89/sistech_fe_portoprogram.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd sistech_fe_portoprogram
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Run the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+## 📁 Project Structure
+
+```text
+sistech_fe_portoprogram/
+├── app/          # Application pages and layouts
+├── components/   # Reusable UI components
+├── public/       # Static assets
+├── package.json  # Project dependencies and scripts
+└── README.md
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🌐 Deployment
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+This project is deployed using Vercel.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Visit the live application:
 
-## Learn More
+[SISTECH CAFE – Live Website](https://sistech-fe-portoprogram.vercel.app/)
 
-To learn more about Next.js, take a look at the following resources:
+## 👩‍💻 Author
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+**Hanifah Nur Mawaddah**
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Informatics Engineering Student  
+Faculty of Computer Science, Universitas Brawijaya
 
-## Deploy on Vercel
+- GitHub: [@hanifahnm89](https://github.com/hanifahnm89)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Made with ☕ and passion for web development.
