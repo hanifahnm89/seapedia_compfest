@@ -2,10 +2,6 @@
 
 SEAPEDIA is a web-based seafood marketplace designed to connect buyers, sellers, and delivery partners in one platform. The application provides a digital marketplace experience where users can explore seafood products and access features based on their account roles.
 
-> **Project type:** Independent Project  
-> **Role:** Full-Stack Developer  
-> **Repository:** [hanifahnm89/seapedia_compfest](https://github.com/hanifahnm89/seapedia_compfest)
-
 ## Features
 
 - **User Authentication** — Account authentication using JSON Web Tokens (JWT).
